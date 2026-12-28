@@ -1,0 +1,15 @@
+{
+  "name": "La mia vetta",
+  "short_name": "La mia vetta",
+  "lang": "it",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#1b1418",
+  "theme_color": "#1b1418",
+  "icons": [
+    {"src": "icona.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icona.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
